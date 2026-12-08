@@ -185,7 +185,7 @@ export default function App() {
                       <p className="text-base text-white/80">
                         Passionate about Cybersecurity,Machine Learning, and Competitive Programming.
                       </p>
-                      <p className="text-white/80">Dankaur, India</p>
+                      <p className="text-white/80">Delhi, India</p>
                     </div>
                   </div>
                 </div>
